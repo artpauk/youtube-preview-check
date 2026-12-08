@@ -1,0 +1,5 @@
+*.exe
+/dist/
+previews-report_*.txt
+.DS_Store
+Thumbs.db
