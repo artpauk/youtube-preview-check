@@ -51,7 +51,8 @@ DNS 192.168.1.1 говорит:
 
 ## Скачать и запустить
 
-Готовые файлы — на странице **[Releases](../../releases)**.
+Готовые файлы — на странице
+**[Releases](https://github.com/artpauk/youtube-preview-check/releases)**.
 
 **Windows.** Скачай `youtube-preview-check-windows-amd64.zip`, распакуй в любую
 папку и запусти **`run.cmd`** двойным щелчком. Именно `run.cmd`, а не `.exe`:
@@ -179,7 +180,9 @@ tests each one with a real TLS request (certificate verified) for thumbnails,
 avatars and `i9`, searches alternative candidates if all of them are dead,
 then prints the exact router commands.
 
-Download from **[Releases](../../releases)**. Windows: unpack and run
+Download from
+**[Releases](https://github.com/artpauk/youtube-preview-check/releases)**.
+Windows: unpack and run
 `run.cmd`. Linux/macOS: unpack the tarball and run `./youtube-preview-check`.
 Flags: `-dns`, `-timeout`, `-json`, `-out`, `-version`.
 Exit codes: `0` works, `1` no live address, `2` DNS unreachable, `3` fix needed.
